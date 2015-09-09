@@ -11,7 +11,7 @@ Welcome to Combinator official Wiki, here you will find more in depth documentat
 
 ##Syntax
 
-  * register
+  * [register](/chrisbaldwinj/combinator/wiki/Syntax#register)
       * title
       * exec
       * repeat
@@ -20,13 +20,13 @@ Welcome to Combinator official Wiki, here you will find more in depth documentat
       * ignoreClass
       * executed
       * called
-  * reset
-  * record
+  * [reset](/chrisbaldwinj/combinator/wiki/Syntax#reset)
+  * [record](/chrisbaldwinj/combinator/wiki/Syntax#record)
        * stop
-  * release
-  * listen
-  * trigger
-  * fetch
+  * [release](/chrisbaldwinj/combinator/wiki/Syntax#release)
+  * [listen](/chrisbaldwinj/combinator/wiki/Syntax#listen)
+  * [trigger](/chrisbaldwinj/combinator/wiki/Syntax#trigger)
+  * [fetch](/chrisbaldwinj/combinator/wiki/Syntax#fetch)
 
 
 ##Examples
