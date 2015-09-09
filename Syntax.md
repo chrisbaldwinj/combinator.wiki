@@ -5,6 +5,7 @@
 **combinator.register(combinator,properties);**
 
 `combinator` 
+
 type: string
 
 A combinator can be up to four keys, sense JavaScript can only handle the results of four keys pressed simultaneously. A combinator can only be a string and must be separated by a `+` sign. 
@@ -12,6 +13,7 @@ A combinator can be up to four keys, sense JavaScript can only handle the result
 Example: `"ctrl+b"`
 
 `properties`
+
 type: object
 A set of key/value pairs that configures the combinator. All settings are optional except for `exec` which needs to run on the execution of a combinator pressed.
 
@@ -21,14 +23,18 @@ A set of key/value pairs that configures the combinator. All settings are option
 #Properties of Register
 
 `title`
+
 type: string
+
 default:null
 
 Used for later versions. Optional parameter
 
 
 `repeat`
+
 type:boolean
+
 default: true
 
 This is to tell combinator weather to repeat the combinator being pressed or not. For instance pressed <kbd>ctrl+z</kbd> in a word document and not releasing will continue to undo any text. Now if we set `repeat` to true the combinator will run once, and then if the user lifts their finger and press the combinator again it will run once more.
@@ -36,19 +42,25 @@ This is to tell combinator weather to repeat the combinator being pressed or not
 
 
 `input`
+
 type:boolean
+
 default:true
 
 This is to tell combinator weather or not the combinators should work inside of `inputs`, `textareas`, or any true `contenteditable` elements. Default is true so it will work in all.
 
 `once`
+
 type:boolean
+
 default:false
 
 This is to tell combinator weather or not to run more than once. Once it is executed it will not ever run again until the page is refreshed or the combinator is reset.
 
 `ignoreClass`
+
 type:string
+
 default:null
 
 This is a string of class(es) separated by a space to tell combinator where to ignore the combinators. For example.
@@ -65,21 +77,27 @@ Combinator will not work in the `contenteditable` div nor the `input` with a cla
 
 
 `exec`
+
 type:function
 
 The `exec` property of `register` is the callback to execute once a command is pressed. One argument is passed to this function which is a sequence function.
 
 `exec:sequence(key,callback[,target])`
+
 type:function
 
 `key`
+
 type: string
 
 `callback`
+
 type:function
 
 `target`
+
 type:node
+
 default: `document`
 
 
@@ -102,6 +120,7 @@ Inside the `sequence` function we pass `e` that is the event of `keydown`. This 
 **combinator.reset(combinator);**
 
 `combinator` 
+
 type: string
 
 A combinator can be up to four keys, sense JavaScript can only handle the results of four keys pressed simultaneously. A combinator can only be a string and must be separated by a `+` sign. 
@@ -116,12 +135,15 @@ This will return false if a combinator does not exist. This resets the action of
 **combinator.record(callback[,target]);**
 
 `callback`
+
 type: function
 
 The callback is a function that runs on every `keydown` event.
 
 `target`
+
 type: Node
+
 default: `document`
 
 The target must be a node. This node will be where the events are being listened to.
@@ -136,6 +158,7 @@ This function is useful for testing to reset or to do more than what `combinator
 **combinator.release(combinator);**
 
 `combinator` 
+
 type: string
 
 A combinator can be up to four keys, sense JavaScript can only handle the results of four keys pressed simultaneously. A combinator can only be a string and must be separated by a `+` sign. 
@@ -149,7 +172,9 @@ To overwrite any combinators you must first release them. We made this so that t
 **combinator.listen([target]);**
 
 `target` 
+
 type: Node
+
 default: `document`
 
 Change `target` if you don't want to listen to the entire document of the page.
@@ -163,6 +188,7 @@ Listen is the `init` of combinator. Combinator will not start until you tell it 
 **combinator.trigger(combinator);**
 
 `combinator`
+
 type:string
 
 A combinator can be up to four keys, sense JavaScript can only handle the results of four keys pressed simultaneously. A combinator can only be a string and must be separated by a `+` sign. 
@@ -175,7 +201,9 @@ The trigger function will trigger the `exec` function of any combinator without 
 **combinator.fetch(combinator);**
 
 `combinator`
+
 type:string
+
 
 A combinator can be up to four keys, sense JavaScript can only handle the results of four keys pressed simultaneously. A combinator can only be a string and must be separated by a `+` sign. 
 
