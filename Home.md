@@ -1,9 +1,9 @@
 Welcome to Combinator official Wiki, here you will find more in depth documentation of Combinator. Please read the table of contents below to find anything you are looking for specifically.
 
 ##Creating
-    * Which Combinator javascript file to use
-    * Where do I place Combinator?
-    * How do I initialize Combinator?
+  * Which Combinator javascript file 
+  * Where do I place Combinator?
+  * How do I initialize Combinator?
 
 
 ***
@@ -11,22 +11,22 @@ Welcome to Combinator official Wiki, here you will find more in depth documentat
 
 ##Syntax
 
-    * register
-        * title
-        * exec
-        * repeat
-        * input
-        * once
-        * ignoreClass
-        * executed
-        * called
-    * reset
-    * record
-         * stop
-    * release
-    * listen
-    * trigger
-    * fetch
+  * register
+      * title
+      * exec
+      * repeat
+      * input
+      * once
+      * ignoreClass
+      * executed
+      * called
+  * reset
+  * record
+       * stop
+  * release
+  * listen
+  * trigger
+  * fetch
 
 
 ##Examples
