@@ -18,6 +18,17 @@ type: object
 A set of key/value pairs that configures the combinator. All settings are optional except for `exec` which needs to run on the execution of a combinator pressed.
 
 
+**NOTE:**
+   The following combinators **WILL NOT** work to be overwritten, this is due to Chrome4 making it so you can not overwrite these so we decided to not allow any browser to use these to create formal cross browser compatibility. Please read further here https://groups.google.com/a/chromium.org/forum/?fromgroups=#!topic/chromium-bugs/Ntc1byZXHfU
+
+  Follow combinators will throw a new error.
+  ["ctrl+n", "ctrl+shift+n", "ctrl+t", "ctrl+shift+t", "ctrl+w", "ctrl+shift+w"];
+  <kbd>ctrl</kbd> + <kbd>n</kbd>
+  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>n</kbd>
+  <kbd>ctrl</kbd> + <kbd>t</kbd>
+  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>t</kbd>
+  <kbd>ctrl</kbd> + <kbd>w</kbd>
+  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>w</kbd>
 ****
 
 #Properties of Register
