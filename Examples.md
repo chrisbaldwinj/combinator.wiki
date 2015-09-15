@@ -1,4 +1,4 @@
-<a name="example_1"></a>#Example 1
+<a name="example_1"></a># Example 1
 
 This example will print `Hello World` to the console, we turned off `repeat` but if you go to example 2 you will see the same thing except repeat is on. To show you the different between repeats.
 
@@ -12,7 +12,7 @@ combinator.register("ctrl+d",{
 });
 ```
 
-<a name="example_2"></a>#Example 2
+<a name="example_2"></a># Example 2
 
 This example shows you the same thing as Example 1 except that we have repeat on, which is the default so we don't add it to our new command.
 
@@ -25,7 +25,7 @@ combinator.register("ctrl+d",{
 });
 ```
 
-<a name="sequence_callback"></a>#Sequence Callback
+<a name="sequence_callback"></a># Sequence Callback
 
 This function will show you how the sequence callback works, which is a waiting function to run when we press a key that we chose.
 
@@ -41,7 +41,7 @@ combinator.register("ctrl+d",{
 });
 ```
 
-<a name="triggering"></a>#Triggering a combinator
+<a name="triggering"></a># Triggering a combinator
 
 So we have <kbd>ctrl</kbd> + <kbd>d</kbd> as a combinator above, so we'll use that for our next example. We will trigger this without a user pressing this combinator.
 
@@ -52,7 +52,7 @@ combinator.trigger("ctrl+d");
 The only difference is if we have a sequence we will still have to wait for the user to press, for example `b`, and then the message will appear.
 
 
-<a name="textareainputs"></a>#Texarea and Inputs
+<a name="textareainputs"></a># Texarea and Inputs
 
 ```js
 combinator.register("ctrl+d",{
