@@ -65,7 +65,7 @@ default:null
 
 This is a string of class(es) separated by a space to tell combinator where to ignore the combinators. For example.
 
-`ignoreClass:"ignore-halt ignore"
+`ignoreClass:"ignore-halt ignore"`
 
 ```html
    <div class="ignore-halt" contenteditable></div>
